@@ -1,0 +1,11 @@
+Model Information:
+* title:	вул.Довженка поз.42 Блок А квартира 4
+* source:	https://sketchfab.com/3d-models/42-4-52a0a33c4ea740e0838f623999811f19
+* author:	Ternopilbud (https://sketchfab.com/ternopilbud)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "вул.Довженка поз.42 Блок А квартира 4" (https://sketchfab.com/3d-models/42-4-52a0a33c4ea740e0838f623999811f19) by Ternopilbud (https://sketchfab.com/ternopilbud) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
